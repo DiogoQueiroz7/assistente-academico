@@ -1,0 +1,13 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Chave do Groq
+.env
+
+# Cache do Python
+__pycache__/
+
+# Dados gravados ao usar o agente (os de exemplo continuam no repositório)
+data/atividades.csv
+data/notas.csv
