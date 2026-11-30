@@ -1,0 +1,3 @@
+[client]
+# Esconde o botão "Deploy" e o menu de desenvolvedor do Streamlit
+toolbarMode = "minimal"
