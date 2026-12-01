@@ -8,6 +8,10 @@ Integrantes:
 
 - Diogo Queiroz
 
+Aplicação publicada no Render: https://assistente-academico-lm2w.onrender.com (no plano gratuito a primeira abertura pode demorar cerca de 1 minuto).
+
+O passo a passo do desenvolvimento, da configuração do ambiente, da execução local e do deploy está no [TUTORIAL.md](TUTORIAL.md).
+
 ## Tecnologias
 
 - Python 3.13

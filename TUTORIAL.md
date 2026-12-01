@@ -232,12 +232,12 @@ Passo a passo:
 
 1. Criar uma conta em https://render.com (dá para entrar com a conta do GitHub).
 2. No painel, clicar em **New** > **Blueprint**.
-3. Conectar o GitHub e escolher o repositório `assistente-academico`.
+3. Escolher o repositório `assistente-academico`. Dá para conectar o GitHub ou colar o endereço público do repositório em **Public Git Repository**.
 4. O Render lê o `render.yaml` e pede o valor de `GROQ_API_KEY`: colar a chave do Groq.
-5. Clicar em **Deploy Blueprint** e esperar o build terminar (alguns minutos).
-6. Abrir o endereço que aparece no serviço (algo como `https://assistente-academico.onrender.com`).
+5. Clicar em **Deploy Blueprint** e esperar o build terminar (cerca de 1 minuto).
+6. Abrir o endereço que aparece no serviço. O nosso ficou em https://assistente-academico-lm2w.onrender.com (o Render coloca um sufixo quando o nome já está em uso).
 
-Cada `git push` na branch `main` faz um novo deploy automático.
+Com o GitHub conectado, cada `git push` na branch `main` faz um novo deploy automático. Usando o endereço público, o deploy novo é feito pelo botão **Manual Deploy** do serviço.
 
 Observações do plano gratuito:
 
