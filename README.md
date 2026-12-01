@@ -7,6 +7,9 @@ Agente inteligente que ajuda o estudante a organizar a vida acadêmica. Pela con
 Integrantes:
 
 - Diogo Queiroz
+- Fernando Tinno
+- Gabriel Alves
+- João Victor Carrenho
 
 Aplicação publicada no Render: https://assistente-academico-lm2w.onrender.com (no plano gratuito a primeira abertura pode demorar cerca de 1 minuto).
 
